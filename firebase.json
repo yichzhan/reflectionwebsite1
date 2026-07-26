@@ -12,6 +12,14 @@
     ],
     "rewrites": [
       {
+        "source": "/beforeat",
+        "destination": "/beforeat.html"
+      },
+      {
+        "source": "/beforeat/support",
+        "destination": "/beforeat-support.html"
+      },
+      {
         "source": "**",
         "destination": "/index.html"
       }

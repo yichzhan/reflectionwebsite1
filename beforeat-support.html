@@ -1,0 +1,324 @@
+<!DOCTYPE HTML>
+<!--
+	Beforeat Support — part of the Reflection Technology website (reflection-tech.com)
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beforeat Support — Help with your nutrition journey</title>
+  <meta name="description" content="Beforeat help, app instructions, frequently asked questions, and customer support.">
+  <meta name="theme-color" content="#312450">
+  <link rel="canonical" href="https://reflection-tech.com/beforeat/support" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta property="og:title" content="Beforeat Support" />
+  <meta property="og:description" content="Guides, FAQ, and contact support for the Beforeat nutrition tracking app." />
+  <meta property="og:url" content="https://reflection-tech.com/beforeat/support" />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --violet-950:#261c3e; --violet-900:#312450; --violet-700:#5e42a6;
+      --indigo:#5052b5; --magenta:#b74e91; --green:#3ba461;
+      --cream:#fbf8f1; --ink:#20251f; --muted:#6f786f; --white:#fff;
+      --line:rgba(255,255,255,.16); --soft-line:#e8e3da;
+      --shadow:0 28px 70px rgba(20,12,42,.22);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.65}
+    img{display:block;max-width:100%}
+    a{color:inherit}
+    button,input,select,textarea{font:inherit}
+    .wrap{width:min(1160px,calc(100% - 48px));margin:0 auto}
+    .nav{position:sticky;top:0;z-index:20;background:rgba(49,36,80,.92);border-bottom:1px solid var(--line);color:#fff;backdrop-filter:blur(18px)}
+    .nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;text-decoration:none;letter-spacing:-.02em}
+    .brand img{width:42px;height:42px;border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+    .nav-links{display:flex;align-items:center;gap:26px}
+    .nav-links a{color:rgba(255,255,255,.68);font-size:.72rem;font-weight:800;letter-spacing:.15em;text-decoration:none;text-transform:uppercase}
+    .nav-links a:hover,.nav-links a[aria-current="page"]{color:#fff}
+    .back-link{
+      border-left:1px solid var(--line);
+      padding-left:22px;
+      margin-left:4px;
+      color:rgba(255,255,255,.68) !important;
+    }
+    .back-link:hover{color:#fff !important}
+    .button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 27px;border:1px solid rgba(255,255,255,.42);border-radius:999px;background:transparent;color:#fff;font-size:.76rem;font-weight:800;letter-spacing:.11em;text-decoration:none;text-transform:uppercase;cursor:pointer;transition:.2s ease}
+    .button:hover{transform:translateY(-2px);border-color:#fff;background:rgba(255,255,255,.1)}
+    .button.light{border-color:#fff;background:#fff;color:var(--violet-900)}
+    .button.green{border:0;background:linear-gradient(90deg,#4dbb73,#2f874e);color:#fff}
+    .button.green:hover{box-shadow:0 12px 30px rgba(47,135,78,.25)}
+
+    .hero{position:relative;overflow:hidden;padding:118px 0 102px;background:var(--violet-700);color:#fff}
+    .hero:before{content:"";position:absolute;inset:-280px -180px auto auto;width:620px;height:620px;border-radius:50%;background:var(--magenta);filter:blur(100px);opacity:.48}
+    .hero-grid{position:relative;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:70px}
+    .eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:22px;color:rgba(255,255,255,.75);font-size:.74rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:42px;height:3px;border-radius:3px;background:linear-gradient(90deg,#cbb8ff,#ee9acb)}
+    h1,h2,h3,p{margin-top:0}
+    h1{margin-bottom:23px;font-size:clamp(3.2rem,7vw,6.4rem);line-height:.98;letter-spacing:-.065em}
+    .hero p{max-width:660px;margin-bottom:34px;color:rgba(255,255,255,.76);font-size:1.22rem}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+    .quick-card{padding:34px;border:1px solid rgba(255,255,255,.22);border-radius:24px;background:rgba(38,28,62,.38);box-shadow:var(--shadow);backdrop-filter:blur(14px)}
+    .quick-card h2{font-size:1.35rem}
+    .quick-card ul{margin:20px 0 0;padding:0;list-style:none}
+    .quick-card a{display:flex;justify-content:space-between;padding:14px 0;border-top:1px solid var(--line);color:rgba(255,255,255,.78);text-decoration:none}
+    .quick-card a:hover{color:#fff}
+
+    .section{padding:105px 0}
+    .section-head{max-width:760px;margin-bottom:54px}
+    .section-head .kicker{margin-bottom:12px;color:var(--green);font-size:.75rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    .section-head h2{margin-bottom:16px;font-size:clamp(2.35rem,5vw,4.2rem);line-height:1.06;letter-spacing:-.05em}
+    .section-head p{color:var(--muted);font-size:1.1rem}
+    .guide{background:#fff}
+    .guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .guide-card{overflow:hidden;border:1px solid var(--soft-line);border-radius:24px;background:var(--cream);box-shadow:0 18px 50px rgba(49,36,80,.07)}
+    .shot-wrap{height:340px;overflow:hidden;background:#eee9df}
+    .shot-wrap img{width:100%;height:100%;object-fit:cover;object-position:top}
+    .guide-copy{padding:30px}
+    .step-label{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;color:var(--green);font-size:.74rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+    .step-label span{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#e4f3e9}
+    .guide-card h3{margin-bottom:10px;font-size:1.35rem;line-height:1.25}
+    .guide-card p{margin:0;color:var(--muted);font-size:.95rem}
+
+    .details{background:var(--indigo);color:#fff}
+    .details .section-head p{color:rgba(255,255,255,.68)}
+    .feature-row{display:grid;grid-template-columns:.75fr 1.25fr;align-items:center;gap:78px}
+    .feature-row + .feature-row{margin-top:92px;padding-top:92px;border-top:1px solid var(--line)}
+    .phone-shot{width:min(330px,78vw);max-height:650px;margin:auto;overflow:hidden;border:10px solid #211a2a;border-radius:42px;box-shadow:var(--shadow);background:#211a2a}
+    .phone-shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+    .feature-copy h3{margin-bottom:16px;font-size:clamp(2rem,4vw,3.4rem);line-height:1.08;letter-spacing:-.045em}
+    .feature-copy p{color:rgba(255,255,255,.7)}
+    .tips{display:grid;gap:14px;margin:28px 0 0;padding:0;list-style:none}
+    .tips li{display:grid;grid-template-columns:34px 1fr;gap:12px}
+    .tips li:before{content:"✓";display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.11);color:#d9f4e3;font-weight:800}
+
+    .faq{background:var(--violet-950);color:#fff}
+    .faq-list{display:grid;gap:12px;max-width:900px}
+    details{border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.055)}
+    summary{position:relative;padding:23px 62px 23px 24px;font-weight:800;cursor:pointer;list-style:none}
+    summary::-webkit-details-marker{display:none}
+    summary:after{content:"+";position:absolute;right:24px;top:17px;color:#d99ac6;font-size:1.6rem}
+    details[open] summary:after{content:"−"}
+    details p{margin:0;padding:0 24px 24px;color:rgba(255,255,255,.66)}
+
+    .contact{background:var(--cream)}
+    .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
+    .contact-copy h2{font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.04;letter-spacing:-.055em}
+    .contact-copy p{color:var(--muted)}
+    .email-card{margin-top:30px;padding:24px;border:1px solid var(--soft-line);border-radius:18px;background:#fff}
+    .email-card small{display:block;color:var(--muted);font-weight:700}
+    .email-card a{color:var(--green);font-weight:800;text-decoration:none;overflow-wrap:anywhere}
+    .support-form{padding:38px;border:1px solid var(--soft-line);border-radius:24px;background:#fff;box-shadow:0 22px 60px rgba(49,36,80,.09)}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .field{display:grid;gap:8px}
+    .field.full{grid-column:1/-1}
+    label{font-size:.82rem;font-weight:800}
+    input,select,textarea{width:100%;border:1px solid #dad5cb;border-radius:12px;background:#fbfaf7;color:var(--ink);outline:0}
+    input,select{height:52px;padding:0 15px}
+    textarea{min-height:160px;padding:14px 15px;resize:vertical}
+    input:focus,select:focus,textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(59,164,97,.12)}
+    .form-note{margin:15px 0 20px;color:var(--muted);font-size:.8rem}
+
+    footer{padding:42px 0;background:var(--violet-950);color:rgba(255,255,255,.4);font-size:.82rem}
+    .footer-inner{display:flex;justify-content:space-between;gap:24px}
+    footer a{text-decoration:none}
+    footer a:hover{color:#fff}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
+    .reveal.visible{opacity:1;transform:none}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+    @media(max-width:920px){
+      .nav-links a:not([aria-current="page"]):not(.back-link){display:none}
+      .hero-grid,.contact-grid{grid-template-columns:1fr}
+      .quick-card{max-width:560px}
+      .guide-grid{grid-template-columns:1fr 1fr}
+      .feature-row{grid-template-columns:1fr;gap:50px}
+      .feature-row:nth-of-type(even) .feature-copy{order:-1}
+    }
+    @media(max-width:620px){
+      .wrap{width:min(100% - 30px,1160px)}
+      .nav-inner{height:68px}.brand img{width:38px;height:38px}
+      .hero{padding:88px 0 78px}
+      h1{font-size:3.6rem}
+      .section{padding:78px 0}
+      .guide-grid,.form-grid{grid-template-columns:1fr}
+      .shot-wrap{height:390px}
+      .support-form{padding:25px}
+      .footer-inner{flex-direction:column}
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="beforeat.html"><img src="images/beforeat-icon.png" alt=""><span>Beforeat</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#guides">Guides</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" aria-current="page">Contact support</a>
+        <a class="back-link" href="beforeat.html">← Beforeat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Beforeat Support</div>
+          <h1>How can we help?</h1>
+          <p>Learn the essentials, find answers to common questions, or send our support team a message.</p>
+          <div class="hero-actions">
+            <a class="button light" href="#guides">Explore guides</a>
+            <a class="button" href="#contact">Submit an inquiry</a>
+          </div>
+        </div>
+        <aside class="quick-card" aria-label="Quick support links">
+          <h2>Popular help topics</h2>
+          <ul>
+            <li><a href="#log-meal"><span>Log your first meal</span><span>→</span></a></li>
+            <li><a href="#review"><span>Review AI results</span><span>→</span></a></li>
+            <li><a href="#insights"><span>Understand Insights</span><span>→</span></a></li>
+            <li><a href="#membership"><span>Memberships</span><span>→</span></a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section guide" id="guides">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div class="kicker">Getting started</div>
+          <h2>Your first meal, from photo to diary.</h2>
+          <p>Beforeat is designed to make food logging quick. Follow these steps whenever you want to add a meal.</p>
+        </header>
+        <div class="guide-grid">
+          <article class="guide-card reveal" id="log-meal">
+            <div class="shot-wrap"><img src="images/support-today.png" alt="Beforeat Today screen with the add meal button"></div>
+            <div class="guide-copy"><div class="step-label"><span>1</span> Start</div><h3>Tap the green plus button</h3><p>From Today, Diary, or Insights, tap the large green + button. Take a new photo or choose an existing meal picture.</p></div>
+          </article>
+          <article class="guide-card reveal">
+            <div class="shot-wrap"><img src="images/support-analyzing.png" alt="Beforeat analyzing a photographed meal"></div>
+            <div class="guide-copy"><div class="step-label"><span>2</span> Analyze</div><h3>Let AI read your plate</h3><p>Beforeat detects visible foods, estimates the portion, and calculates calories and macros. Keep the app open while analysis completes.</p></div>
+          </article>
+          <article class="guide-card reveal" id="review">
+            <div class="shot-wrap"><img src="images/support-review.png" alt="Beforeat review and save screen"></div>
+            <div class="guide-copy"><div class="step-label"><span>3</span> Review</div><h3>Confirm and adjust</h3><p>Choose the closest food match, review serving size and nutrition estimates, then save. Every logged entry remains editable.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section details">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div class="eyebrow">Make Beforeat yours</div>
+          <h2>Go beyond basic meal logging.</h2>
+          <p>Use your diary to understand patterns, personalize recommendations, and choose the feature level that fits your routine.</p>
+        </header>
+        <div class="feature-row" id="insights">
+          <div class="phone-shot reveal"><img src="images/support-insights.png" alt="Beforeat weekly Insights and personalized suggestions"></div>
+          <div class="feature-copy reveal">
+            <h3>Understand your Insights</h3>
+            <p>Insights summarizes your recent diary and compares your average intake with the goals you set. Suggestions are general guidance, not medical advice.</p>
+            <ul class="tips">
+              <li><span>Log meals consistently to make weekly patterns more useful.</span></li>
+              <li><span>Complete your profile so suggestions can respect your diet style and preferences.</span></li>
+              <li><span>Use refresh to ask Beforeat to highlight another useful pattern.</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="feature-row" id="membership">
+          <div class="feature-copy reveal">
+            <h3>Manage your membership</h3>
+            <p>Open Settings and select Membership to compare available plans. Purchases and renewals are handled securely through your Apple Account.</p>
+            <ul class="tips">
+              <li><span>Free supports up to three logged meals each day.</span></li>
+              <li><span>Lite increases the daily meal allowance.</span></li>
+              <li><span>Premium adds unlimited meal logging and Beforeat AI.</span></li>
+            </ul>
+          </div>
+          <div class="phone-shot reveal"><img src="images/support-membership.png" alt="Beforeat membership plan comparison"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div class="eyebrow">Frequently asked questions</div>
+          <h2>Quick answers.</h2>
+        </header>
+        <div class="faq-list reveal">
+          <details><summary>How accurate are the nutrition estimates?</summary><p>Beforeat provides estimates based on the visible food, serving information, and available nutrition databases. Results can vary with ingredients and preparation, so review and adjust every entry when needed.</p></details>
+          <details><summary>Can I edit or delete a saved meal?</summary><p>Yes. Open a meal from Today or Diary to change its name, serving, macros, meal type, or date. You can also delete an entry from the Diary.</p></details>
+          <details><summary>Does Beforeat require an account?</summary><p>No separate Beforeat account is required. Your diary starts on your iPhone. Optional iCloud synchronization uses your private Apple iCloud account.</p></details>
+          <details><summary>Where are my photos and meal records stored?</summary><p>Meal records and photos are stored on your iPhone. If you enable iCloud sync, supported information is also stored in your private iCloud database so it can be restored and synchronized.</p></details>
+          <details><summary>Can Beforeat work without sending photos to a cloud AI provider?</summary><p>Yes. Choose an available on-device AI engine in Settings. Cloud engines are optional and only receive a selected meal photo after the required permission.</p></details>
+          <details><summary>How do I restore or cancel a subscription?</summary><p>Open Settings → Membership in Beforeat to restore purchases. Subscription changes and cancellations are managed through Settings → Apple Account → Subscriptions on your iPhone.</p></details>
+          <details><summary>Why is Apple Health not updating?</summary><p>Confirm Apple Health is connected in Beforeat Settings, then review Beforeat's permissions in the Health app. New, edited, and deleted meals synchronize only when the corresponding Health access is allowed.</p></details>
+          <details><summary>How can I improve an incorrect food result?</summary><p>Choose another suggestion on the Review &amp; save screen, type the meal name manually, then adjust the serving and macros. Clear, well-lit photos taken directly above the plate usually work best.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-copy reveal">
+          <div class="section-head">
+            <div class="kicker">Contact support</div>
+            <h2>Still need a hand?</h2>
+            <p>Tell us what happened and include the steps that led to the issue. Please do not include passwords, API keys, payment details, or sensitive health information.</p>
+          </div>
+          <div class="email-card">
+            <small>You can also email us directly</small>
+            <a href="mailto:support@reflection-tech.com">support@reflection-tech.com</a>
+          </div>
+        </div>
+        <form class="support-form reveal" method="POST" action="https://formsubmit.co/support@reflection-tech.com">
+          <input type="hidden" name="_subject" value="New Beforeat support inquiry">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+          <div class="form-grid">
+            <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="topic">What can we help with?</label>
+              <select id="topic" name="topic" required>
+                <option value="">Choose a topic</option>
+                <option>Using Beforeat</option><option>Meal analysis</option><option>Account or iCloud data</option>
+                <option>Membership or purchase</option><option>Bug report</option><option>Feature request or feedback</option><option>Privacy question</option><option>Other</option>
+              </select>
+            </div>
+            <div class="field"><label for="version">Beforeat version (optional)</label><input id="version" name="app_version" type="text" placeholder="For example, 1.0"></div>
+            <div class="field full"><label for="message">How can we help?</label><textarea id="message" name="message" placeholder="Describe your question, what you expected, and what happened instead." required></textarea></div>
+          </div>
+          <p class="form-note">Submitting opens a secure confirmation page. Your message is delivered to Reflection Technology support.</p>
+          <button class="button green" type="submit">Send to support</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© 2026 Reflection Technology Limited. General guidance only — not medical advice.</span>
+      <span><a href="beforeat.html">Beforeat</a> · <a href="mailto:support@reflection-tech.com">support@reflection-tech.com</a> · Hong Kong</span>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: .1 });
+    document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
+  </script>
+</body>
+</html>
